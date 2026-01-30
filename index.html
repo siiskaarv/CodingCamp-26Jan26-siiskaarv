@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakpia Yusfa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="site-body">
+
+    <script src="js/script.js"></script>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#beranda" class="logo-wrapper">
+                <img src="images/logo.png" alt="Logo" class="logo-img">
+            </a>
+
+            <div class="nav-menu">
+                <a href="#beranda" class="nav-link">Beranda</a>
+                <a href="#profil" class="nav-link">Profil</a>
+                <a href="#product" class="nav-link">Produk</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+            </div>
+
+            <button id="mobile-menu-btn" class="menu-toggle">
+                <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu hidden">
+            <a href="#beranda">Beranda</a>
+            <a href="#profil">Profil</a>
+            <a href="#product">Produk</a>
+            <a href="#contact">Kontak</a>
+        </div>
+    </nav>
+    
+    <hr>
+
+    <main>
+    <header id="beranda" class="hero-bg">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Kelezatan Tiap Lapis</h1>
+            <p id="welcome-speech" class="hero-subtitle"></p>
+            
+            <a href="#product" class="hero-btn">
+                Lihat Produk
+            </a>
+        </div>
+    </header>
+
+    <hr />
+
+    <section id="profil" class="profile-section">
+        <div class="container-custom">
+            
+            <div class="section-header">
+                <h2 class="section-title">Tentang Kami</h2>
+            </div>
+
+            <div class="about-container">
+                <div class="about-content">
+                    <p>
+                        <strong>Bakpia Yusfa</strong> hadir sebagai pelopor bakpia autentik yang memadukan cita rasa legendaris dengan kearifan lokal Jawa Timur. Bermula dari dapur sederhana dengan resep keluarga yang dijaga turun-temurun.
+                        Kami menjaga kualitas rasa dengan bahan pilihan, tanpa pengawet buatan, dan proses yang higienis demi kepuasan pelanggan. Setiap gigitan adalah janji kami akan rasa yang tak terlupakan.
+                    </p>
+                </div>
+            </div>
+
+            <div class="visimisi-container">
+                
+                <div class="vm-card card">
+                    <h3>Visi</h3>
+                    <p>"Menjadi produsen bakpia homemade pilihan utama yang dikenal karena kualitas, kebersihan, dan rasa yang autentik."</p>
+                </div>
+
+                <div class="vm-card card">
+                    <h3>Misi</h3>
+                    <ul>
+                        <li>✓ Mempertahankan resep tradisional dengan sentuhan inovasi modern.</li>
+                        <li>✓ Memberdayakan bahan baku lokal berkualitas tinggi.</li>
+                        <li>✓ Memberikan pelayanan yang hangat dan ramah.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <hr />
+
+    <section id="product" class="product-section">
+        <div class="container-custom">
+            
+            <div class="product-header">
+                <h2 class="section-title">Galeri Produk</h2>
+                <p class="product-subtitle">Pilihan rasa terbaik langsung dari dapur kami.</p>
+            </div>
+
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="images/kacang.png" alt="Kacang Hijau" class="product-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="product-title">Kacang Hijau</h3>
+                        <p class="product-desc">Rasa original klasik.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                            <img src="images/coklat.png" alt="Coklat Lumer" class="product-img">
+                        </div>
+                    <div class="card-content">
+                        <h3 class="product-title">Coklat Lumer</h3>
+                        <p class="product-desc">Coklat premium meleleh.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="images/keju.png" alt="Keju Spesial" class="product-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="product-title">Keju Spesial</h3>
+                        <p class="product-desc">Gurih keju asli.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="images/ubi.png" alt="Ubi Ungu" class="product-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="product-title">Ubi Ungu</h3>
+                        <p class="product-desc">Manis alami ubi ungu.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <hr />
+
+    <section id="contact" class="contact-section">
+        <div class="container-custom contact-wrapper">
+            
+            <h2 class="section-title">Hubungi Kami</h2>
+            <p class="contact-subtitle">Punya pertanyaan? Kirim pesan sekarang.</p>
+
+            <div class="contact-card">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Nama</label>
+                        <input type="text" id="name" class="input-field">
+                        <small class="error-msg hidden" id="error-name">Nama wajib diisi</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" class="input-field">
+                        <small class="error-msg hidden" id="error-email">Email tidak valid</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Pesan</label>
+                        <textarea id="message" rows="4" class="input-field"></textarea>
+                        <small class="error-msg hidden" id="error-message">Pesan tidak boleh kosong</small>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Kirim Pesan</button>
+                </form>
+            </div>
+            
+            <div id="result-container" class="result-box hidden">
+                <h3 class="result-title">Pesan Terkirim!</h3>
+                <p><strong>Nama:</strong> <span id="res-name"></span></p>
+                <p><strong>Pesan:</strong> <span id="res-message"></span></p>
+            </div>
+
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container-custom">
+            <p class="footer-text">&copy; 2026 Bakpia Yusfa. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
